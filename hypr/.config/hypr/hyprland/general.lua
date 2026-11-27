@@ -1,6 +1,9 @@
 -- MONITOR CONFIG
 hl.monitor({
     output = "",
+--     bitdepth = 10,
+--     render:direct_scanout = 0,
+--     cm = "auto",
     mode = "preferred",
     position = "auto",
     scale = 1
@@ -112,6 +115,9 @@ hl.config({
         smart_split = false,
         smart_resizing = false
         -- precise_mouse_move = true,
+    },
+    render = {
+        cm_auto_hdr = 0
     },
 })
 -- Curves
@@ -255,7 +261,7 @@ hl.animation({
 hl.config({
     input = {
         kb_layout = "us",
-        numlock_by_default = true,
+        numlock_by_default = false,
         repeat_delay = 250,
         repeat_rate = 35,
 
